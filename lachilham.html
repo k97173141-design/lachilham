@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>لا تشيل هم – مع خالد بن سلطان في القدرات</title>
+  <style>
+    body { font-family: 'Tahoma', sans-serif; background-color: #f4f4f4; padding: 20px; }
+    h1, h2 { color: #2c3e50; text-align: center; }
+    .section { margin-bottom: 30px; }
+    ul { background: #ecf0f1; padding: 15px; border-radius: 8px; }
+    li { margin-bottom: 10px; }
+    button {
+      background-color: #16a085;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    #motivation {
+      background-color: #dff9fb;
+      padding: 15px;
+      border-radius: 8px;
+      font-weight: bold;
+      color: #130f40;
+      text-align: center;
+    }
+    #doneMessage {
+      text-align: center;
+      color: #27ae60;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>لا تشيل هم 💥<br>مع خالد بن سلطان في القدرات</h1>
+  <p style="text-align: center; font-size: 18px; color:#7f8c8d;">
+    موقعك الشخصي لخطة مذاكرة القدرات، مصمم لك وبأسلوبك. كل يوم تقرب من هدفك، لا تشيل هم… خلك قدها!
+  </p>
+
+  <div class="section">
+    <h2>📅 الجدول اليومي بعد المدرسة</h2>
+    <ul>
+      <li>2:30م – 3:30م: راحة + غداء + صلاة</li>
+      <li>3:30م – 5:00م: مذاكرة الكمي (رياضيات)</li>
+      <li>5:00م – 5:30م: راحة قصيرة + صلاة العصر</li>
+      <li>5:30م – 7:00م: مذاكرة اللفظي (مفردات + استيعاب)</li>
+    </ul>
+    <button onclick="markDone()">✅ أنجزت اليوم</button>
+    <p id="doneMessage"></p>
+  </div>
+
+  <div class="section">
+    <h2>📚 الخطة الأسبوعية</h2>
+    <ul>
+      <li><strong>الأسبوع 1:</strong> مراجعة الدورة + تثبيت الأساسيات</li>
+      <li><strong>الأسبوع 2:</strong> تدريب مكثف + حل تمارين متنوعة</li>
+      <li><strong>الأسبوع 3:</strong> اختبارات محاكاة + تحليل الأخطاء</li>
+      <li><strong>الأسبوع 4:</strong> مراجعة نهائية + استعداد نفسي</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🔗 روابط مفيدة</h2>
+    <ul>
+      <li><a href="https://www.qiyas.sa" target="_blank">نماذج الوزارة الرسمية</a></li>
+      <li><a href="https://www.youtube.com/@abdullahqodrat" target="_blank">قناة عبدالله العتيبي على يوتيوب</a></li>
+      <li><a href="https://tafawaq.sa" target="_blank">تطبيق تفوّق للتدريب</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>💬 تحفيز يومي</h2>
+    <div id="motivation">اضغط الزر للحصول على تحفيز!</div>
+    <button onclick="showMotivation()">🎯 أعطني تحفيز</button>
+  </div>
+
+  <script>
+    function markDone() {
+      document.getElementById("doneMessage").innerText = "👏 ممتاز! استمر، أنت تقترب من هدفك.";
+    }
+
+    function showMotivation() {
+      const messages = [
+        "كل سؤال تحله يقربك من درجتك!",
+        "لا تستسلم، النجاح ينتظرك!",
+        "أنت قدها، وبتحقق أعلى درجة!",
+        "التركيز اليوم يصنع الفرق غدًا!",
+        "ابدأ الآن، المستقبل ينتظرك!"
+      ];
+      const random = Math.floor(Math.random() * messages.length);
+      document.getElementById("motivation").innerText = messages[random];
+    }
+  </script>
+
+</body>
+</html>
